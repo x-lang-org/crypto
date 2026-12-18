@@ -136,7 +136,7 @@ DATA ·constants<>+0x1c(SB)/4, $0x6b206574
 	VMRLF v, w, d // d = {a[3], b[3], c[3], d[3]}
 
 // func xorKeyStreamVX(dst, src []byte, key *[8]uint32, nonce *[3]uint32, counter *uint32)
-TEXT ·xorKeyStreamVX(SB), NOSPLIT, $0
+TEXT ·xor_key_stream_vx(SB), NOSPLIT, $0
 	MOVD $·constants<>(SB), R1
 	MOVD dst+0(FP), R2         // R2=&dst[0]
 	LMG  src+24(FP), R3, R4    // R3=&src[0] R4=len(src)

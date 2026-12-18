@@ -15,7 +15,7 @@ GLOBL	·constants(SB), NOPTR|RODATA, $32
 #define	NUM_ROUNDS 10
 
 // func xorKeyStreamVX(out, in *byte, n uint64, counter, key *byte)
-TEXT ·xorKeyStreamVX(SB), $0-40
+TEXT ·xor_key_stream_vx(SB), $0-40
 	MOVV	out+0(FP), R4
 	MOVV	in+8(FP), R5
 	MOVV	n+16(FP), R6

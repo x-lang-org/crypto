@@ -169,7 +169,7 @@ hashADDone:
 
 // func chacha20Poly1305Open(dst []byte, key []uint32, src []byte, ad []byte) bool
 // Requires: AVX, AVX2, BMI2, CMOV, SSE2
-TEXT ·chacha20Poly1305Open(SB), $288-97
+TEXT ·chacha20_poly1305_open(SB), $288-97
 	// For aligned stack access
 	MOVQ           SP, BP
 	ADDQ           $0x20, BP
@@ -2472,7 +2472,7 @@ GLOBL ·andMask<>(SB), RODATA|NOPTR, $240
 
 // func chacha20Poly1305Seal(dst []byte, key []uint32, src []byte, ad []byte)
 // Requires: AVX, AVX2, BMI2, CMOV, SSE2
-TEXT ·chacha20Poly1305Seal(SB), $288-96
+TEXT ·chacha20_poly1305_seal(SB), $288-96
 	MOVQ           SP, BP
 	ADDQ           $0x20, BP
 	ANDQ           $-32, BP

@@ -4,9 +4,9 @@
 
 #include "textflag.h"
 
-// func hashBlocksSSE2(h *[8]uint32, c *[2]uint32, flag uint32, blocks []byte)
+// func hash_blocks_sse2(h *[8]uint32, c *[2]uint32, flag uint32, blocks []byte)
 // Requires: SSE2
-TEXT ·hashBlocksSSE2(SB), $672-48
+TEXT ·hash_blocks_sse2(SB), $672-48
 	MOVQ  h+0(FP), AX
 	MOVQ  c+8(FP), BX
 	MOVL  flag+16(FP), CX
@@ -828,9 +828,9 @@ DATA rol8<>+0(SB)/8, $0x0407060500030201
 DATA rol8<>+8(SB)/8, $0x0c0f0e0d080b0a09
 GLOBL rol8<>(SB), RODATA|NOPTR, $16
 
-// func hashBlocksSSSE3(h *[8]uint32, c *[2]uint32, flag uint32, blocks []byte)
+// func hash_blocks_ssse3(h *[8]uint32, c *[2]uint32, flag uint32, blocks []byte)
 // Requires: SSE2, SSSE3
-TEXT ·hashBlocksSSSE3(SB), $672-48
+TEXT ·hash_blocks_ssse3(SB), $672-48
 	MOVQ  h+0(FP), AX
 	MOVQ  c+8(FP), BX
 	MOVL  flag+16(FP), CX
@@ -1508,9 +1508,9 @@ loop:
 	MOVOU  X1, 16(AX)
 	RET
 
-// func hashBlocksSSE4(h *[8]uint32, c *[2]uint32, flag uint32, blocks []byte)
+// func hash_blocks_sse4(h *[8]uint32, c *[2]uint32, flag uint32, blocks []byte)
 // Requires: SSE2, SSE4.1, SSSE3
-TEXT ·hashBlocksSSE4(SB), $32-48
+TEXT ·hash_blocks_sse4(SB), $32-48
 	MOVQ  h+0(FP), AX
 	MOVQ  c+8(FP), BX
 	MOVL  flag+16(FP), CX

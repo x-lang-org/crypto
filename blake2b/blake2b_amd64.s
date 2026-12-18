@@ -4,9 +4,9 @@
 
 #include "textflag.h"
 
-// func hashBlocksSSE4(h *[8]uint64, c *[2]uint64, flag uint64, blocks []byte)
+// func hash_blocks_sse4(h *[8]uint64, c *[2]uint64, flag uint64, blocks []byte)
 // Requires: SSE2, SSE4.1, SSSE3
-TEXT ·hashBlocksSSE4(SB), NOSPLIT, $288-48
+TEXT ·hash_blocks_sse4(SB), NOSPLIT, $288-48
 	MOVQ  h+0(FP), AX
 	MOVQ  c+8(FP), BX
 	MOVQ  flag+16(FP), CX

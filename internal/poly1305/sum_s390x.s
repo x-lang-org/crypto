@@ -231,7 +231,7 @@ DATA ·constants<>+0x28(SB)/8, $0x1d1d1d1d1d1f1e1d
 	VN     MOD26, d2, d2     // [in0₂₆[2], in1₂₆[2]]
 
 // func updateVX(state *macState, msg []byte)
-TEXT ·updateVX(SB), NOSPLIT, $0
+TEXT ·update_vx(SB), NOSPLIT, $0
 	MOVD state+0(FP), R1
 	LMG  msg+8(FP), R2, R3 // R2=msg_base, R3=msg_len
 

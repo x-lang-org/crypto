@@ -2,9 +2,9 @@
 
 //go:build amd64 && !purego && gc
 
-// func salsa2020XORKeyStream(out *byte, in *byte, n uint64, nonce *byte, key *byte)
+// func salsa2020_xor_key_stream(out *byte, in *byte, n uint64, nonce *byte, key *byte)
 // Requires: SSE2
-TEXT ·salsa2020XORKeyStream(SB), $456-40
+TEXT ·salsa2020_xor_key_stream(SB), $456-40
 	// This needs up to 64 bytes at 360(R12); hence the non-obvious frame size.
 	MOVQ   out+0(FP), DI
 	MOVQ   in+8(FP), SI

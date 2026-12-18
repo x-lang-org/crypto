@@ -23,7 +23,7 @@ GLOBL	·incRotMatrix(SB), NOPTR|RODATA, $32
 #define NUM_ROUNDS 10
 
 // func xorKeyStreamVX(dst, src []byte, key *[8]uint32, nonce *[3]uint32, counter *uint32)
-TEXT ·xorKeyStreamVX(SB), NOSPLIT, $0
+TEXT ·xor_key_stream_vx(SB), NOSPLIT, $0
 	MOVV	dst+0(FP), R4
 	MOVV	src+24(FP), R5
 	MOVV	src_len+32(FP), R6

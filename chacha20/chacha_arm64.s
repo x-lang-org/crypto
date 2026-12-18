@@ -9,7 +9,7 @@
 #define NUM_ROUNDS 10
 
 // func xorKeyStreamVX(dst, src []byte, key *[8]uint32, nonce *[3]uint32, counter *uint32)
-TEXT ·xorKeyStreamVX(SB), NOSPLIT, $0
+TEXT ·xor_key_stream_vx(SB), NOSPLIT, $0
 	MOVD	dst+0(FP), R1
 	MOVD	src+24(FP), R2
 	MOVD	src_len+32(FP), R3

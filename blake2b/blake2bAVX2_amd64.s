@@ -4,9 +4,9 @@
 
 #include "textflag.h"
 
-// func hashBlocksAVX2(h *[8]uint64, c *[2]uint64, flag uint64, blocks []byte)
+// func hash_blocks_avx2(h *[8]uint64, c *[2]uint64, flag uint64, blocks []byte)
 // Requires: AVX, AVX2
-TEXT ·hashBlocksAVX2(SB), NOSPLIT, $320-48
+TEXT ·hash_blocks_avx2(SB), NOSPLIT, $320-48
 	MOVQ    h+0(FP), AX
 	MOVQ    c+8(FP), BX
 	MOVQ    flag+16(FP), CX
@@ -1828,9 +1828,9 @@ DATA ·AVX2_iv1<>+16(SB)/8, $0x1f83d9abfb41bd6b
 DATA ·AVX2_iv1<>+24(SB)/8, $0x5be0cd19137e2179
 GLOBL ·AVX2_iv1<>(SB), RODATA|NOPTR, $32
 
-// func hashBlocksAVX(h *[8]uint64, c *[2]uint64, flag uint64, blocks []byte)
+// func hash_blocks_avx(h *[8]uint64, c *[2]uint64, flag uint64, blocks []byte)
 // Requires: AVX, SSE2
-TEXT ·hashBlocksAVX(SB), NOSPLIT, $288-48
+TEXT ·hash_blocks_avx(SB), NOSPLIT, $288-48
 	MOVQ    h+0(FP), AX
 	MOVQ    c+8(FP), BX
 	MOVQ    flag+16(FP), CX

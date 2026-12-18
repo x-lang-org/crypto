@@ -160,7 +160,7 @@
 	STORE_MSG_1(off)
 
 // func blamkaLOONG64(b *block)
-TEXT ·blamkaLOONG64(SB), NOSPLIT, $0-8
+TEXT ·blamka_loong64(SB), NOSPLIT, $0-8
 	MOVV	b+0(FP), R4
 
 	VXORV	V13, V13, V13	// V13 = 0, used by SHUFFLE/SHUFFLE_INV
@@ -188,7 +188,7 @@ TEXT ·blamkaLOONG64(SB), NOSPLIT, $0-8
 	RET
 
 // func mixBlocksVX(out, a, b, c *block)
-TEXT ·mixBlocksVX(SB), NOSPLIT, $0-32
+TEXT ·mix_blocks_vx(SB), NOSPLIT, $0-32
 	MOVV	out+0(FP), R4
 	MOVV	a+8(FP), R5
 	MOVV	b+16(FP), R6
@@ -213,7 +213,7 @@ mixloop:
 	RET
 
 // func xorBlocksVX(out, a, b, c *block)
-TEXT ·xorBlocksVX(SB), NOSPLIT, $0-32
+TEXT ·xor_blocks_vx(SB), NOSPLIT, $0-32
 	MOVV	out+0(FP), R4
 	MOVV	a+8(FP), R5
 	MOVV	b+16(FP), R6

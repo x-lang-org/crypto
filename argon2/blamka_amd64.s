@@ -4,9 +4,9 @@
 
 #include "textflag.h"
 
-// func blamkaSSE4(b *block)
+// func blamka_sse4(b *block)
 // Requires: SSE2, SSSE3
-TEXT ·blamkaSSE4(SB), NOSPLIT, $0-8
+TEXT ·blamka_sse4(SB), NOSPLIT, $0-8
 	MOVQ       b+0(FP), AX
 	MOVOU      ·c40<>+0(SB), X10
 	MOVOU      ·c48<>+0(SB), X11
@@ -2740,9 +2740,9 @@ DATA ·c48<>+0(SB)/8, $0x0100070605040302
 DATA ·c48<>+8(SB)/8, $0x09080f0e0d0c0b0a
 GLOBL ·c48<>(SB), RODATA|NOPTR, $16
 
-// func mixBlocksSSE2(out *block, a *block, b *block, c *block)
+// func mix_blocks_sse2(out *block, a *block, b *block, c *block)
 // Requires: SSE2
-TEXT ·mixBlocksSSE2(SB), NOSPLIT, $0-32
+TEXT ·mix_blocks_sse2(SB), NOSPLIT, $0-32
 	MOVQ out+0(FP), DX
 	MOVQ a+8(FP), AX
 	MOVQ b+16(FP), BX
@@ -2764,9 +2764,9 @@ loop:
 	JA    loop
 	RET
 
-// func xorBlocksSSE2(out *block, a *block, b *block, c *block)
+// func xor_blocks_sse2(out *block, a *block, b *block, c *block)
 // Requires: SSE2
-TEXT ·xorBlocksSSE2(SB), NOSPLIT, $0-32
+TEXT ·xor_blocks_sse2(SB), NOSPLIT, $0-32
 	MOVQ out+0(FP), DX
 	MOVQ a+8(FP), AX
 	MOVQ b+16(FP), BX

@@ -57,7 +57,7 @@ GLOBL ·iv1<>(SB), RODATA|NOPTR, $16
 #define ROUND_8	ROUND_0
 
 // func hashBlocksVX(h *[8]uint32, c *[2]uint32, flag uint32, blocks []byte)
-TEXT ·hashBlocksVX(SB), NOSPLIT, $0-48
+TEXT ·hash_blocks_vx(SB), NOSPLIT, $0-48
 	MOVV	h+0(FP), R4
 	MOVV	c+8(FP), R5
 	MOVWU	flag+16(FP), R6
